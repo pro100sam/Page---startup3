@@ -1,0 +1,361 @@
+body {
+  font-family: "DM Sans", sans-serif;
+  text-align: center;
+}
+
+.font1 {
+  font-size: 42px;
+  line-height: 52px;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+  color: #1e0e62;
+}
+
+.font2 {
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 32px;
+  color: #1e0e62;
+}
+
+.font3 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 26px;
+  color: #1e0e62;
+}
+
+.font4 {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 26px;
+  letter-spacing: 2px;
+  color: #15143966;
+  text-transform: uppercase;
+}
+
+.team4 .font4 {
+  color: #25dac5;
+}
+
+.font5 {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: #15143966;
+}
+
+.text a,
+.team2 > a {
+  border: 2px solid #ebeaed;
+  padding: 10px 30px 10px 30px;
+  border-radius: 40px;
+}
+.text a,
+.team2 > a,
+.team2 .team2socials > a,
+.team4 a {
+  text-decoration: none;
+}
+
+.team1 .text {
+  width: 816px;
+
+  margin: 120px auto 90px auto;
+}
+
+.team1 .font1 {
+  margin: 0px 0px 20px 0px;
+}
+
+.team1 .font2 {
+  margin: 0px 0px 40px 0px;
+}
+
+.team1container {
+  display: flex;
+  width: 1140px;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.team1person {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 370px;
+  margin: 0px 15px 0px 0px;
+  border: 2px solid #ebeaed;
+}
+
+.team1person:last-child {
+  margin: 0;
+}
+
+.team1photo img {
+  height: 120px;
+  width: 120px;
+  border-radius: 50%;
+  margin: 50px 0px 20px 0px;
+}
+
+.team1container .font2 {
+  margin: 0px 0px 20px 0px;
+}
+
+.team1socials {
+  display: flex;
+  margin: auto 0px 0px 0px;
+}
+
+.team1socials a {
+  border: 2px solid #ebeaed;
+
+  width: 122px;
+  height: 59px;
+}
+
+.link {
+  height: 59px;
+  display: flex;
+}
+
+.link img {
+  margin: auto;
+}
+
+.team2 {
+  background: url(img/0a665aac13b7133f03e6dc25064059014385a8fa.jpg) 100% 60%;
+  padding: 80px 60px 80px 60px;
+}
+
+.team2 .font1,
+.team2 > .text > .font2,
+.team2 .font3,
+.team4 a {
+  color: #ffffff;
+}
+
+.team2 .font1 {
+  margin: 0px 0px 20px 0px;
+}
+
+.team2 .text {
+  margin: 0px auto 60px auto;
+}
+
+.team2container {
+  display: flex;
+  width: 1170px;
+  margin: 0 auto;
+  justify-content: center;
+  background-color: white;
+  width: 1170px;
+  margin: 0px auto 60px auto;
+}
+
+.team2 .team2person {
+  border-left: 2px solid #ebeaed;
+  border-right: 2px solid #ebeaed;
+  min-width: 390px;
+}
+
+.team2 .team2person:first-child {
+  border-left: 0px solid #ebeaed;
+}
+
+.team2 .team2person:last-child {
+  border-right: 0px solid #ebeaed;
+}
+
+.team2 .team1photo img {
+  height: 160px;
+  width: 160px;
+}
+
+.team2 .team2socials {
+  margin: 20px 10px 60px 0px;
+}
+
+.team2 .team2socials a {
+  margin: 0px 15px 0px 0px;
+}
+
+.team2 .team2socials a:last-child {
+  margin: 0px 0px 0px 0px;
+}
+
+.team3 .font1 {
+  margin: 60px auto 60px auto;
+  width: 769px;
+}
+
+.team3container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  width: 1200px;
+  margin: 0px auto 0px auto;
+}
+
+.team3person {
+  margin: 0px 30px 0px 0px;
+  width: 270px;
+  margin: 0px 30px 50px 0px;
+}
+
+.team3person:last-child,
+.team3person:nth-child(4) {
+  margin: 0px 0px 50px 0px;
+}
+
+.team3person .team3photo img {
+  border-radius: 20px;
+}
+
+.team3 .font2 {
+  margin: 10px 0px 10px 0px;
+}
+
+.team4 {
+  margin: 0px 0px 100px 0px;
+}
+
+.team4container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 1190px;
+  margin: 60px auto 0px auto;
+}
+
+.team4person {
+  width: 270px;
+  margin: 0px 100px 80px 0px;
+}
+
+.team4person:last-child,
+.team4person:nth-child(3) {
+  margin: 0px 0px 80px 0px;
+}
+
+.team4person .font2 {
+  margin: 10px 0px 10px 0px;
+}
+
+.team4person .font4 {
+  margin: 0px 0px 10px 0px;
+}
+
+.team4 a {
+  padding: 20px 50px 20px 50px;
+  border-radius: 40px;
+  background-color: #25dac5;
+}
+
+.team5 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  background-color: #1e0e62;
+  padding: 100px;
+}
+
+.container {
+  width: 754px;
+}
+
+.team5 .text .font1,
+.team5 .font2,
+.team5 .font4 {
+  color: #ffffff;
+  text-align: left;
+}
+
+.team5 .text .font2 {
+  margin: 30px 0px 0px 0px;
+}
+
+.team5container {
+  display: flex;
+  flex-wrap: wrap;
+
+  margin: 60px 0px 0px 0px;
+}
+
+.team5person {
+  text-align: left;
+  margin: 0px 70px 70px 0px;
+}
+
+.team5person:last-child,
+.team5person:nth-child(4) {
+  margin: 0px 70px 00px 0px;
+}
+
+.team5photo img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.team5 .font2 {
+  margin: 10px 0px 10px 0px;
+}
+
+.team5 .font4 {
+  margin: 10px 0px 20px 0px;
+}
+
+.team5 .team2socials a img {
+  margin: 0px 20px 0px 0px;
+}
+
+.wrapper {
+}
+.team1 {
+}
+.text {
+}
+.font1 {
+}
+.font2 {
+}
+.font3 {
+}
+.team1container {
+}
+.team1person {
+}
+.team1photo {
+}
+.team1name {
+}
+.font4 {
+}
+.team1socials {
+}
+.link {
+}
+.team2 {
+}
+.team2container {
+}
+.team2person {
+}
+.team2socials {
+}
+.team3 {
+}
+.team3container {
+}
+.team3person {
+}
+.team3photo {
+}
+.team3name {
+}
